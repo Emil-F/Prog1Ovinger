@@ -1,0 +1,17 @@
+title Øving 10 - Oppgave 2
+
+actor Bruker
+participant MenyRegister
+participant Rett
+participant Meny
+
+Bruker->MenyRegister: regNyRett(navn, type, pris, oppskrift)
+MenyRegister->Rett: navn, type, pris, oppskrift
+Rett->>MenyRegister: New Rett(navn, type, pris, oppskrift)
+Bruker->MenyRegister: finnRett(navn)
+MenyRegister-->>Bruker: Rett
+Bruker->MenyRegister: finnAlleRetterAvType(type)
+MenyRegister-->>Bruker: Retter av type
+Bruker->MenyRegister: regNyMeny(navn)
+MenyRegister->Meny: navn
+Meny->>MenyRegister: New Meny(navn)

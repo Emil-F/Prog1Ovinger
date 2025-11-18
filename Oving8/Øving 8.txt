@@ -1,0 +1,8 @@
+title Øving 8
+
+Arbtaker->Person: toString()
+Person-->Arbtaker: personalia
+Arbtaker->Person: navnFormEtternavnFornavn()
+Person-->Arbtaker: Etternavn, Fornavn
+Arbtaker->Person: getAlder()
+Person-->Arbtaker: Fødselsår
